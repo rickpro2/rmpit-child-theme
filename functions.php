@@ -493,6 +493,13 @@ require_once get_stylesheet_directory() . '/bundled-plugins/required_plugins.php
 
 
 
+/* Site Branding (built into the theme) */
+require_once get_stylesheet_directory() . '/inc/site-branding.php';
+
+
+
+
+
 /* Custom Maintenance Page */
 function rmpit_custom_maintenance_mode() {
     if (!current_user_can('edit_themes') || !is_user_logged_in()) {
