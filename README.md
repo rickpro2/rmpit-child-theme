@@ -14,6 +14,12 @@ RMPTI base theme for WordPress.
 Simply deactivate and delete the Theme. 
 
 ### Changelog
+= 4.1 =
+* Built-in Site Branding
+    - Embedded White Label CMS into the theme (no separate plugin required)
+    - Rebranded as "Site Branding" under Settings; removed vendor logo, ads and external links
+    - Loads from /site-branding via /inc/site-branding.php
+
 = 4.0 =
 * Installed Required Plugins List
     -  Other Plugins
