@@ -14,6 +14,11 @@ RMPTI base theme for WordPress.
 Simply deactivate and delete the Theme. 
 
 ### Changelog
+= 4.2 =
+* Installed Required Plugins List
+    -  Other Plugins
+        - Novamira
+
 = 4.1 =
 * Built-in Site Branding
     - Embedded White Label CMS into the theme (no separate plugin required)

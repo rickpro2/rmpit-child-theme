@@ -397,6 +397,12 @@ function rmpit_register_required_plugins() {
 			'force_activation'   => true, 
 			'force_deactivation' => true,
 		),
+				
+		array(
+			'name'               => 'Novamira',
+			'slug'               => 'novamira', 
+			'source'             => get_stylesheet_directory() . '/bundled-plugins/plugins/novamira-2.0.1.zip',
+		),
 	);
 
 	/*
