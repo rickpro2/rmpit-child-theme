@@ -403,6 +403,12 @@ function rmpit_register_required_plugins() {
 			'slug'               => 'novamira', 
 			'source'             => get_stylesheet_directory() . '/bundled-plugins/plugins/novamira-2.0.1.zip',
 		),
+						
+		array(
+			'name'               => 'Easy Maintenance Mode, Coming Soon Page & Under Construction with Countdown Timer',
+			'slug'               => 'easy-maintenance-timer', 
+		),
+
 	);
 
 	/*

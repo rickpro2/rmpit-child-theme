@@ -14,6 +14,12 @@ RMPTI base theme for WordPress.
 Simply deactivate and delete the Theme. 
 
 ### Changelog
+= 4.3 =
+* Installed Required Plugins List
+    -  Other Plugins
+        - Easy Maintenance Mode, Coming Soon Page & Under Construction with Countdown Timer
+
+
 = 4.2 =
 * Installed Required Plugins List
     -  Other Plugins
