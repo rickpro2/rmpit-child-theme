@@ -1,0 +1,65 @@
+name: Sync built-in Site Branding
+
+# Checks wordpress.org weekly for a new White Label CMS release. When there is
+# one, it re-applies the RMPIT rebrand and opens a pull request into `testing`
+# for review. It never pushes to `main` and never auto-merges: a human reviews
+# every sync before it can reach the live site.
+
+on:
+  schedule:
+    - cron: '0 6 * * 1'   # every Monday, 06:00 UTC
+  workflow_dispatch: {}    # plus a manual "Run workflow" button
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: site-branding-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the testing branch
+        uses: actions/checkout@v4
+        with:
+          ref: testing
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Run the sync
+        id: sync
+        env:
+          SYNC_REPORT_PATH: ${{ runner.temp }}/sync-report.md
+        run: python .github/scripts/sync_site_branding.py
+
+      - name: Open a review pull request
+        if: steps.sync.outputs.updated == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WL_VERSION: ${{ steps.sync.outputs.wlcms_version }}
+          THEME_VERSION: ${{ steps.sync.outputs.theme_version }}
+          REPORT: ${{ runner.temp }}/sync-report.md
+        run: |
+          set -e
+          BRANCH="auto/site-branding-sync-${WL_VERSION}"
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$BRANCH"
+          git add -A
+          git commit -m "Sync built-in Site Branding to White Label CMS ${WL_VERSION}"
+          git push --force -u origin "$BRANCH"
+          if gh pr view "$BRANCH" >/dev/null 2>&1; then
+            echo "A pull request for $BRANCH already exists; it now points at the latest sync."
+          else
+            gh pr create \
+              --base testing \
+              --head "$BRANCH" \
+              --title "Sync Site Branding to White Label CMS ${WL_VERSION} (theme ${THEME_VERSION})" \
+              --body-file "$REPORT"
+          fi

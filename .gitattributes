@@ -1,0 +1,15 @@
+# Keep the embedded Site Branding engine stored with LF line endings so that
+# release-to-release auto-sync diffs show only real changes, not line-ending churn.
+site-branding/**/*.php  text eol=lf
+site-branding/**/*.js   text eol=lf
+site-branding/**/*.css  text eol=lf
+site-branding/**/*.pot  text eol=lf
+site-branding/**/*.po   text eol=lf
+inc/site-branding.php   text eol=lf
+
+# Binary assets inside the engine must never be line-ending normalised.
+site-branding/**/*.png  binary
+site-branding/**/*.jpg  binary
+site-branding/**/*.jpeg binary
+site-branding/**/*.gif  binary
+site-branding/**/*.mo   binary
