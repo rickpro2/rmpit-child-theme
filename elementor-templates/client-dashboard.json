@@ -1,0 +1,3554 @@
+{
+  "title": "Client Dashboard – Website Welcome & Training",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": {
+    "hide_title": "yes",
+    "background_background": "classic",
+    "background_color": "#F4F7FB"
+  },
+  "content": [
+    {
+      "id": "0341c058",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "column": "34",
+          "row": "34",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "px",
+          "top": "32",
+          "right": "24",
+          "bottom": "40",
+          "left": "24",
+          "isLinked": false
+        },
+        "boxed_width": {
+          "unit": "px",
+          "size": 1180,
+          "sizes": []
+        },
+        "background_background": "classic",
+        "background_color": "#F4F7FB",
+        "padding_mobile": {
+          "unit": "px",
+          "top": "16",
+          "right": "14",
+          "bottom": "28",
+          "left": "14",
+          "isLinked": false
+        },
+        "_title": "Client Dashboard"
+      },
+      "elements": [
+        {
+          "id": "0341c006",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "column": "18",
+              "row": "18",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "40",
+              "right": "42",
+              "bottom": "40",
+              "left": "42",
+              "isLinked": false
+            },
+            "background_background": "classic",
+            "background_color": "#172D46",
+            "border_radius": {
+              "unit": "px",
+              "top": "22",
+              "right": "22",
+              "bottom": "22",
+              "left": "22",
+              "isLinked": true
+            },
+            "padding_tablet": {
+              "unit": "px",
+              "top": "32",
+              "right": "32",
+              "bottom": "32",
+              "left": "32",
+              "isLinked": true
+            },
+            "padding_mobile": {
+              "unit": "px",
+              "top": "26",
+              "right": "20",
+              "bottom": "26",
+              "left": "20",
+              "isLinked": false
+            },
+            "_title": "Welcome banner"
+          },
+          "elements": [
+            {
+              "id": "0341c001",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Congratulations! Your website is now live!",
+                "header_size": "h1",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Arial",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 46,
+                  "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.17,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 32,
+                  "sizes": []
+                },
+                "_title": "Congratulations! Your website is now live!"
+              },
+              "elements": []
+            },
+            {
+              "id": "0341c002",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Hello! My name is Rickie Proctor, your webmaster&mdash;or, as I like to call myself, your behind-the-scenes web guy. I have truly enjoyed building your new website, and I hope you enjoy using it as much as I enjoyed creating it.</p><p>Before I turn you loose, I have a few important things to share.</p>",
+                "text_color": "#DDE9F4",
+                "typography_typography": "custom",
+                "typography_font_family": "Arial",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 18,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "_title": "Text"
+              },
+              "elements": []
+            },
+            {
+              "id": "0341c005",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "row",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "10",
+                  "row": "10",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "flex_direction_mobile": "column",
+                "flex_wrap": "wrap",
+                "flex_align_items": "flex-start",
+                "_title": "Welcome buttons"
+              },
+              "elements": [
+                {
+                  "id": "0341c003",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "isInner": false,
+                  "settings": {
+                    "text": "Open WordPress dashboard",
+                    "link": {
+                      "url": "/wp-admin/",
+                      "is_external": "",
+                      "nofollow": "",
+                      "custom_attributes": ""
+                    },
+                    "align": "left",
+                    "align_mobile": "justify",
+                    "size": "md",
+                    "button_text_color": "#172D46",
+                    "background_color": "#FFFFFF",
+                    "hover_color": "#172D46",
+                    "button_background_hover_color": "#DDE9F4",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "8",
+                      "right": "8",
+                      "bottom": "8",
+                      "left": "8",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "17",
+                      "bottom": "12",
+                      "left": "17",
+                      "isLinked": false
+                    },
+                    "typography_typography": "custom",
+                    "typography_font_family": "Arial",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.25,
+                      "sizes": []
+                    },
+                    "selected_icon": {
+                      "value": "fas fa-arrow-right",
+                      "library": "fa-solid"
+                    },
+                    "icon_align": "right",
+                    "icon_indent": {
+                      "unit": "px",
+                      "size": 8,
+                      "sizes": []
+                    },
+                    "_title": "Open WordPress dashboard"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0341c004",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "isInner": false,
+                  "settings": {
+                    "text": "Visit your website",
+                    "link": {
+                      "url": "/",
+                      "is_external": "on",
+                      "nofollow": "",
+                      "custom_attributes": ""
+                    },
+                    "align": "left",
+                    "align_mobile": "justify",
+                    "size": "md",
+                    "button_text_color": "#FFFFFF",
+                    "background_color": "#0D766E",
+                    "hover_color": "#FFFFFF",
+                    "button_background_hover_color": "#095C56",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "8",
+                      "right": "8",
+                      "bottom": "8",
+                      "left": "8",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "17",
+                      "bottom": "12",
+                      "left": "17",
+                      "isLinked": false
+                    },
+                    "typography_typography": "custom",
+                    "typography_font_family": "Arial",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.25,
+                      "sizes": []
+                    },
+                    "selected_icon": {
+                      "value": "fas fa-arrow-right",
+                      "library": "fa-solid"
+                    },
+                    "icon_align": "right",
+                    "icon_indent": {
+                      "unit": "px",
+                      "size": 8,
+                      "sizes": []
+                    },
+                    "_title": "Visit your website"
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "0341c059",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "column": "10",
+              "row": "10",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "25",
+              "right": "28",
+              "bottom": "25",
+              "left": "28",
+              "isLinked": false
+            },
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "border_radius": {
+              "unit": "px",
+              "top": "16",
+              "right": "16",
+              "bottom": "16",
+              "left": "16",
+              "isLinked": true
+            },
+            "padding_mobile": {
+              "unit": "px",
+              "top": "20",
+              "right": "20",
+              "bottom": "20",
+              "left": "20",
+              "isLinked": true
+            },
+            "_title": "A message from your webmaster",
+            "border_border": "solid",
+            "border_width": {
+              "isLinked": true,
+              "top": "1",
+              "left": "1",
+              "bottom": "1",
+              "right": "1",
+              "unit": "px"
+            },
+            "border_color": "#DCE5EF"
+          },
+          "elements": [
+            {
+              "id": "0341c05a",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "It's your website. Make it work for you.",
+                "header_size": "h2",
+                "title_color": "#192B40",
+                "typography_typography": "custom",
+                "typography_font_family": "Arial",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 27,
+                  "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.17,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 25,
+                  "sizes": []
+                },
+                "_title": "It's your website. Make it work for you."
+              },
+              "elements": []
+            },
+            {
+              "id": "0341c05b",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Marketing your business online, just like marketing it offline, takes effort. Your new website gives you a strong foundation and the tools you need to get started. Now it is up to you to take the wheel and drive it forward.</p><p>I can help with the technical side, but your motivation, consistency, and effort will make the biggest difference. Keep your content current, share your website with customers, and make it an active part of your business.</p><p><strong>This website is very much yours to use and grow.</strong> The shortcuts and training videos below will help you feel confident managing it.</p>",
+                "text_color": "#52677E",
+                "typography_typography": "custom",
+                "typography_font_family": "Arial",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "_title": "Text"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "0341c025",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "column": "14",
+              "row": "14",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "_title": "Quick access"
+          },
+          "elements": [
+            {
+              "id": "0341c007",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Quick access",
+                "header_size": "h2",
+                "title_color": "#192B40",
+                "typography_typography": "custom",
+                "typography_font_family": "Arial",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 27,
+                  "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.17,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 25,
+                  "sizes": []
+                },
+                "_title": "Quick access"
+              },
+              "elements": []
+            },
+            {
+              "id": "0341c008",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Go straight to the areas you use most often. Sign in with your website account when prompted.</p>",
+                "text_color": "#52677E",
+                "typography_typography": "custom",
+                "typography_font_family": "Arial",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "_title": "Text"
+              },
+              "elements": []
+            },
+            {
+              "id": "0341c015",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "row",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "16",
+                  "row": "16",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "flex_direction_mobile": "column",
+                "flex_wrap": "wrap",
+                "flex_wrap_mobile": "nowrap",
+                "flex_justify_content": "space-between",
+                "flex_align_items": "stretch",
+                "_title": "Website shortcuts"
+              },
+              "elements": [
+                {
+                  "id": "0341c00c",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "12",
+                      "row": "12",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "22",
+                      "right": "22",
+                      "bottom": "22",
+                      "left": "22",
+                      "isLinked": true
+                    },
+                    "width": {
+                      "unit": "%",
+                      "size": 31.8,
+                      "sizes": []
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 48,
+                      "sizes": []
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100,
+                      "sizes": []
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "15",
+                      "right": "15",
+                      "bottom": "15",
+                      "left": "15",
+                      "isLinked": true
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#DCE5EF",
+                    "padding_mobile": {
+                      "unit": "px",
+                      "top": "18",
+                      "right": "18",
+                      "bottom": "18",
+                      "left": "18",
+                      "isLinked": true
+                    },
+                    "flex_justify_content": "space-between",
+                    "_title": "Pages"
+                  },
+                  "elements": [
+                    {
+                      "id": "0341c009",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Pages",
+                        "header_size": "h3",
+                        "title_color": "#192B40",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.17,
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "_title": "Pages"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c00a",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Update your website's existing pages and content.</p>",
+                        "text_color": "#52677E",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.55,
+                          "sizes": []
+                        },
+                        "_title": "Text"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c00b",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "isInner": false,
+                      "settings": {
+                        "text": "Manage pages",
+                        "link": {
+                          "url": "/wp-admin/edit.php?post_type=page",
+                          "is_external": "",
+                          "nofollow": "",
+                          "custom_attributes": ""
+                        },
+                        "align": "justify",
+                        "align_mobile": "justify",
+                        "size": "md",
+                        "button_text_color": "#192B40",
+                        "background_color": "#EDF2F8",
+                        "hover_color": "#192B40",
+                        "button_background_hover_color": "#DDE6F1",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "8",
+                          "right": "8",
+                          "bottom": "8",
+                          "left": "8",
+                          "isLinked": true
+                        },
+                        "text_padding": {
+                          "unit": "px",
+                          "top": "12",
+                          "right": "17",
+                          "bottom": "12",
+                          "left": "17",
+                          "isLinked": false
+                        },
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25,
+                          "sizes": []
+                        },
+                        "selected_icon": {
+                          "value": "fas fa-arrow-right",
+                          "library": "fa-solid"
+                        },
+                        "icon_align": "right",
+                        "icon_indent": {
+                          "unit": "px",
+                          "size": 8,
+                          "sizes": []
+                        },
+                        "_title": "Manage pages"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "0341c010",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "12",
+                      "row": "12",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "22",
+                      "right": "22",
+                      "bottom": "22",
+                      "left": "22",
+                      "isLinked": true
+                    },
+                    "width": {
+                      "unit": "%",
+                      "size": 31.8,
+                      "sizes": []
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 48,
+                      "sizes": []
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100,
+                      "sizes": []
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "15",
+                      "right": "15",
+                      "bottom": "15",
+                      "left": "15",
+                      "isLinked": true
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#DCE5EF",
+                    "padding_mobile": {
+                      "unit": "px",
+                      "top": "18",
+                      "right": "18",
+                      "bottom": "18",
+                      "left": "18",
+                      "isLinked": true
+                    },
+                    "flex_justify_content": "space-between",
+                    "_title": "Media library"
+                  },
+                  "elements": [
+                    {
+                      "id": "0341c00d",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Media library",
+                        "header_size": "h3",
+                        "title_color": "#192B40",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.17,
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "_title": "Media library"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c00e",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Upload or organize images and other files.</p>",
+                        "text_color": "#52677E",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.55,
+                          "sizes": []
+                        },
+                        "_title": "Text"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c00f",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "isInner": false,
+                      "settings": {
+                        "text": "Open media library",
+                        "link": {
+                          "url": "/wp-admin/upload.php",
+                          "is_external": "",
+                          "nofollow": "",
+                          "custom_attributes": ""
+                        },
+                        "align": "justify",
+                        "align_mobile": "justify",
+                        "size": "md",
+                        "button_text_color": "#192B40",
+                        "background_color": "#EDF2F8",
+                        "hover_color": "#192B40",
+                        "button_background_hover_color": "#DDE6F1",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "8",
+                          "right": "8",
+                          "bottom": "8",
+                          "left": "8",
+                          "isLinked": true
+                        },
+                        "text_padding": {
+                          "unit": "px",
+                          "top": "12",
+                          "right": "17",
+                          "bottom": "12",
+                          "left": "17",
+                          "isLinked": false
+                        },
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25,
+                          "sizes": []
+                        },
+                        "selected_icon": {
+                          "value": "fas fa-arrow-right",
+                          "library": "fa-solid"
+                        },
+                        "icon_align": "right",
+                        "icon_indent": {
+                          "unit": "px",
+                          "size": 8,
+                          "sizes": []
+                        },
+                        "_title": "Open media library"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "0341c014",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "12",
+                      "row": "12",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "22",
+                      "right": "22",
+                      "bottom": "22",
+                      "left": "22",
+                      "isLinked": true
+                    },
+                    "width": {
+                      "unit": "%",
+                      "size": 31.8,
+                      "sizes": []
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 48,
+                      "sizes": []
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100,
+                      "sizes": []
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "15",
+                      "right": "15",
+                      "bottom": "15",
+                      "left": "15",
+                      "isLinked": true
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#DCE5EF",
+                    "padding_mobile": {
+                      "unit": "px",
+                      "top": "18",
+                      "right": "18",
+                      "bottom": "18",
+                      "left": "18",
+                      "isLinked": true
+                    },
+                    "flex_justify_content": "space-between",
+                    "_title": "Blog posts"
+                  },
+                  "elements": [
+                    {
+                      "id": "0341c011",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Blog posts",
+                        "header_size": "h3",
+                        "title_color": "#192B40",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.17,
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "_title": "Blog posts"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c012",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Create, edit, or publish news and articles.</p>",
+                        "text_color": "#52677E",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.55,
+                          "sizes": []
+                        },
+                        "_title": "Text"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c013",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "isInner": false,
+                      "settings": {
+                        "text": "Manage posts",
+                        "link": {
+                          "url": "/wp-admin/edit.php",
+                          "is_external": "",
+                          "nofollow": "",
+                          "custom_attributes": ""
+                        },
+                        "align": "justify",
+                        "align_mobile": "justify",
+                        "size": "md",
+                        "button_text_color": "#192B40",
+                        "background_color": "#EDF2F8",
+                        "hover_color": "#192B40",
+                        "button_background_hover_color": "#DDE6F1",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "8",
+                          "right": "8",
+                          "bottom": "8",
+                          "left": "8",
+                          "isLinked": true
+                        },
+                        "text_padding": {
+                          "unit": "px",
+                          "top": "12",
+                          "right": "17",
+                          "bottom": "12",
+                          "left": "17",
+                          "isLinked": false
+                        },
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25,
+                          "sizes": []
+                        },
+                        "selected_icon": {
+                          "value": "fas fa-arrow-right",
+                          "library": "fa-solid"
+                        },
+                        "icon_align": "right",
+                        "icon_indent": {
+                          "unit": "px",
+                          "size": 8,
+                          "sizes": []
+                        },
+                        "_title": "Manage posts"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "0341c016",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Your online store",
+                "header_size": "h3",
+                "title_color": "#192B40",
+                "typography_typography": "custom",
+                "typography_font_family": "Arial",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 22,
+                  "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.17,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 22,
+                  "sizes": []
+                },
+                "_title": "Your online store"
+              },
+              "elements": []
+            },
+            {
+              "id": "0341c017",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>If your website has WooCommerce enabled, use these store management shortcuts.</p>",
+                "text_color": "#52677E",
+                "typography_typography": "custom",
+                "typography_font_family": "Arial",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 14,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "_title": "Text"
+              },
+              "elements": []
+            },
+            {
+              "id": "0341c024",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "row",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "16",
+                  "row": "16",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "flex_direction_mobile": "column",
+                "flex_wrap": "wrap",
+                "flex_wrap_mobile": "nowrap",
+                "flex_justify_content": "space-between",
+                "flex_align_items": "stretch",
+                "_title": "Store shortcuts"
+              },
+              "elements": [
+                {
+                  "id": "0341c01b",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "12",
+                      "row": "12",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "22",
+                      "right": "22",
+                      "bottom": "22",
+                      "left": "22",
+                      "isLinked": true
+                    },
+                    "width": {
+                      "unit": "%",
+                      "size": 31.8,
+                      "sizes": []
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 48,
+                      "sizes": []
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100,
+                      "sizes": []
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "15",
+                      "right": "15",
+                      "bottom": "15",
+                      "left": "15",
+                      "isLinked": true
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#DCE5EF",
+                    "padding_mobile": {
+                      "unit": "px",
+                      "top": "18",
+                      "right": "18",
+                      "bottom": "18",
+                      "left": "18",
+                      "isLinked": true
+                    },
+                    "flex_justify_content": "space-between",
+                    "_title": "Products"
+                  },
+                  "elements": [
+                    {
+                      "id": "0341c018",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Products",
+                        "header_size": "h3",
+                        "title_color": "#192B40",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.17,
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "_title": "Products"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c019",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Add products, update descriptions and prices, and manage stock.</p>",
+                        "text_color": "#52677E",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.55,
+                          "sizes": []
+                        },
+                        "_title": "Text"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c01a",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "isInner": false,
+                      "settings": {
+                        "text": "Manage products",
+                        "link": {
+                          "url": "/wp-admin/edit.php?post_type=product",
+                          "is_external": "",
+                          "nofollow": "",
+                          "custom_attributes": ""
+                        },
+                        "align": "justify",
+                        "align_mobile": "justify",
+                        "size": "md",
+                        "button_text_color": "#192B40",
+                        "background_color": "#EDF2F8",
+                        "hover_color": "#192B40",
+                        "button_background_hover_color": "#DDE6F1",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "8",
+                          "right": "8",
+                          "bottom": "8",
+                          "left": "8",
+                          "isLinked": true
+                        },
+                        "text_padding": {
+                          "unit": "px",
+                          "top": "12",
+                          "right": "17",
+                          "bottom": "12",
+                          "left": "17",
+                          "isLinked": false
+                        },
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25,
+                          "sizes": []
+                        },
+                        "selected_icon": {
+                          "value": "fas fa-arrow-right",
+                          "library": "fa-solid"
+                        },
+                        "icon_align": "right",
+                        "icon_indent": {
+                          "unit": "px",
+                          "size": 8,
+                          "sizes": []
+                        },
+                        "_title": "Manage products"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "0341c01f",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "12",
+                      "row": "12",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "22",
+                      "right": "22",
+                      "bottom": "22",
+                      "left": "22",
+                      "isLinked": true
+                    },
+                    "width": {
+                      "unit": "%",
+                      "size": 31.8,
+                      "sizes": []
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 48,
+                      "sizes": []
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100,
+                      "sizes": []
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "15",
+                      "right": "15",
+                      "bottom": "15",
+                      "left": "15",
+                      "isLinked": true
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#DCE5EF",
+                    "padding_mobile": {
+                      "unit": "px",
+                      "top": "18",
+                      "right": "18",
+                      "bottom": "18",
+                      "left": "18",
+                      "isLinked": true
+                    },
+                    "flex_justify_content": "space-between",
+                    "_title": "Orders"
+                  },
+                  "elements": [
+                    {
+                      "id": "0341c01c",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Orders",
+                        "header_size": "h3",
+                        "title_color": "#192B40",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.17,
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "_title": "Orders"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c01d",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Review purchases and update order fulfillment.</p>",
+                        "text_color": "#52677E",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.55,
+                          "sizes": []
+                        },
+                        "_title": "Text"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c01e",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "isInner": false,
+                      "settings": {
+                        "text": "Manage orders",
+                        "link": {
+                          "url": "/wp-admin/admin.php?page=wc-orders",
+                          "is_external": "",
+                          "nofollow": "",
+                          "custom_attributes": ""
+                        },
+                        "align": "justify",
+                        "align_mobile": "justify",
+                        "size": "md",
+                        "button_text_color": "#192B40",
+                        "background_color": "#EDF2F8",
+                        "hover_color": "#192B40",
+                        "button_background_hover_color": "#DDE6F1",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "8",
+                          "right": "8",
+                          "bottom": "8",
+                          "left": "8",
+                          "isLinked": true
+                        },
+                        "text_padding": {
+                          "unit": "px",
+                          "top": "12",
+                          "right": "17",
+                          "bottom": "12",
+                          "left": "17",
+                          "isLinked": false
+                        },
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25,
+                          "sizes": []
+                        },
+                        "selected_icon": {
+                          "value": "fas fa-arrow-right",
+                          "library": "fa-solid"
+                        },
+                        "icon_align": "right",
+                        "icon_indent": {
+                          "unit": "px",
+                          "size": 8,
+                          "sizes": []
+                        },
+                        "_title": "Manage orders"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "0341c023",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "12",
+                      "row": "12",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "22",
+                      "right": "22",
+                      "bottom": "22",
+                      "left": "22",
+                      "isLinked": true
+                    },
+                    "width": {
+                      "unit": "%",
+                      "size": 31.8,
+                      "sizes": []
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 48,
+                      "sizes": []
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100,
+                      "sizes": []
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "15",
+                      "right": "15",
+                      "bottom": "15",
+                      "left": "15",
+                      "isLinked": true
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#DCE5EF",
+                    "padding_mobile": {
+                      "unit": "px",
+                      "top": "18",
+                      "right": "18",
+                      "bottom": "18",
+                      "left": "18",
+                      "isLinked": true
+                    },
+                    "flex_justify_content": "space-between",
+                    "_title": "Store analytics"
+                  },
+                  "elements": [
+                    {
+                      "id": "0341c020",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Store analytics",
+                        "header_size": "h3",
+                        "title_color": "#192B40",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.17,
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "_title": "Store analytics"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c021",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Review sales and store performance reports.</p>",
+                        "text_color": "#52677E",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.55,
+                          "sizes": []
+                        },
+                        "_title": "Text"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c022",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "isInner": false,
+                      "settings": {
+                        "text": "View analytics",
+                        "link": {
+                          "url": "/wp-admin/admin.php?page=wc-admin&path=%2Fanalytics%2Foverview",
+                          "is_external": "",
+                          "nofollow": "",
+                          "custom_attributes": ""
+                        },
+                        "align": "justify",
+                        "align_mobile": "justify",
+                        "size": "md",
+                        "button_text_color": "#192B40",
+                        "background_color": "#EDF2F8",
+                        "hover_color": "#192B40",
+                        "button_background_hover_color": "#DDE6F1",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "8",
+                          "right": "8",
+                          "bottom": "8",
+                          "left": "8",
+                          "isLinked": true
+                        },
+                        "text_padding": {
+                          "unit": "px",
+                          "top": "12",
+                          "right": "17",
+                          "bottom": "12",
+                          "left": "17",
+                          "isLinked": false
+                        },
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25,
+                          "sizes": []
+                        },
+                        "selected_icon": {
+                          "value": "fas fa-arrow-right",
+                          "library": "fa-solid"
+                        },
+                        "icon_align": "right",
+                        "icon_indent": {
+                          "unit": "px",
+                          "size": 8,
+                          "sizes": []
+                        },
+                        "_title": "View analytics"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "0341c03b",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "column": "14",
+              "row": "14",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "_title": "WordPress and Elementor training"
+          },
+          "elements": [
+            {
+              "id": "0341c026",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Learn WordPress & Elementor",
+                "header_size": "h2",
+                "title_color": "#192B40",
+                "typography_typography": "custom",
+                "typography_font_family": "Arial",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 27,
+                  "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.17,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 25,
+                  "sizes": []
+                },
+                "_title": "Learn WordPress & Elementor"
+              },
+              "elements": []
+            },
+            {
+              "id": "0341c027",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Get comfortable navigating your site, editing content, and updating photos.</p>",
+                "text_color": "#52677E",
+                "typography_typography": "custom",
+                "typography_font_family": "Arial",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "_title": "Text"
+              },
+              "elements": []
+            },
+            {
+              "id": "0341c03a",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "row",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "16",
+                  "row": "16",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "flex_direction_mobile": "column",
+                "flex_wrap": "wrap",
+                "flex_wrap_mobile": "nowrap",
+                "flex_justify_content": "space-between",
+                "flex_align_items": "stretch",
+                "_title": "WordPress training videos"
+              },
+              "elements": [
+                {
+                  "id": "0341c02d",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "12",
+                      "row": "12",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "22",
+                      "right": "22",
+                      "bottom": "22",
+                      "left": "22",
+                      "isLinked": true
+                    },
+                    "width": {
+                      "unit": "%",
+                      "size": 31.8,
+                      "sizes": []
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 48,
+                      "sizes": []
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100,
+                      "sizes": []
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "15",
+                      "right": "15",
+                      "bottom": "15",
+                      "left": "15",
+                      "isLinked": true
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#DCE5EF",
+                    "padding_mobile": {
+                      "unit": "px",
+                      "top": "18",
+                      "right": "18",
+                      "bottom": "18",
+                      "left": "18",
+                      "isLinked": true
+                    },
+                    "flex_justify_content": "space-between",
+                    "_title": "Getting started with WordPress"
+                  },
+                  "elements": [
+                    {
+                      "id": "0341c028",
+                      "elType": "widget",
+                      "widgetType": "video",
+                      "isInner": false,
+                      "settings": {
+                        "video_type": "youtube",
+                        "youtube_url": "https://www.youtube.com/watch?v=VCgWDVu-tOw",
+                        "autoplay": "",
+                        "mute": "",
+                        "controls": "yes",
+                        "lazy_load": "yes",
+                        "yt_privacy": "yes",
+                        "aspect_ratio": "169",
+                        "_title": "Video: Getting started with WordPress"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c029",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Getting started with WordPress",
+                        "header_size": "h3",
+                        "title_color": "#192B40",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.17,
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "_title": "Getting started with WordPress"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c02a",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Take a guided tour of the WordPress dashboard, pages, media, and settings.</p>",
+                        "text_color": "#52677E",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.55,
+                          "sizes": []
+                        },
+                        "_title": "Text"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c02b",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p><strong>Source:</strong> WordPress</p>",
+                        "text_color": "#52677E",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 12,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.55,
+                          "sizes": []
+                        },
+                        "_title": "Text"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c02c",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "isInner": false,
+                      "settings": {
+                        "text": "Watch on YouTube",
+                        "link": {
+                          "url": "https://www.youtube.com/watch?v=VCgWDVu-tOw",
+                          "is_external": "on",
+                          "nofollow": "",
+                          "custom_attributes": ""
+                        },
+                        "align": "justify",
+                        "align_mobile": "justify",
+                        "size": "md",
+                        "button_text_color": "#192B40",
+                        "background_color": "#EDF2F8",
+                        "hover_color": "#192B40",
+                        "button_background_hover_color": "#DDE6F1",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "8",
+                          "right": "8",
+                          "bottom": "8",
+                          "left": "8",
+                          "isLinked": true
+                        },
+                        "text_padding": {
+                          "unit": "px",
+                          "top": "12",
+                          "right": "17",
+                          "bottom": "12",
+                          "left": "17",
+                          "isLinked": false
+                        },
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25,
+                          "sizes": []
+                        },
+                        "selected_icon": {
+                          "value": "fas fa-arrow-right",
+                          "library": "fa-solid"
+                        },
+                        "icon_align": "right",
+                        "icon_indent": {
+                          "unit": "px",
+                          "size": 8,
+                          "sizes": []
+                        },
+                        "_title": "Watch on YouTube"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "0341c033",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "12",
+                      "row": "12",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "22",
+                      "right": "22",
+                      "bottom": "22",
+                      "left": "22",
+                      "isLinked": true
+                    },
+                    "width": {
+                      "unit": "%",
+                      "size": 31.8,
+                      "sizes": []
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 48,
+                      "sizes": []
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100,
+                      "sizes": []
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "15",
+                      "right": "15",
+                      "bottom": "15",
+                      "left": "15",
+                      "isLinked": true
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#DCE5EF",
+                    "padding_mobile": {
+                      "unit": "px",
+                      "top": "18",
+                      "right": "18",
+                      "bottom": "18",
+                      "left": "18",
+                      "isLinked": true
+                    },
+                    "flex_justify_content": "space-between",
+                    "_title": "Edit your website with Elementor"
+                  },
+                  "elements": [
+                    {
+                      "id": "0341c02e",
+                      "elType": "widget",
+                      "widgetType": "video",
+                      "isInner": false,
+                      "settings": {
+                        "video_type": "youtube",
+                        "youtube_url": "https://www.youtube.com/watch?v=bjoG0sU9K0M",
+                        "autoplay": "",
+                        "mute": "",
+                        "controls": "yes",
+                        "lazy_load": "yes",
+                        "yt_privacy": "yes",
+                        "aspect_ratio": "169",
+                        "start": 476,
+                        "_title": "Video: Edit your website with Elementor"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c02f",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Edit your website with Elementor",
+                        "header_size": "h3",
+                        "title_color": "#192B40",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.17,
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "_title": "Edit your website with Elementor"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c030",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Start at the homepage customization chapter to learn how to update text, images, and layouts.</p>",
+                        "text_color": "#52677E",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.55,
+                          "sizes": []
+                        },
+                        "_title": "Text"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c031",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p><strong>Source:</strong> Elementor (2025)</p>",
+                        "text_color": "#52677E",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 12,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.55,
+                          "sizes": []
+                        },
+                        "_title": "Text"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c032",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "isInner": false,
+                      "settings": {
+                        "text": "Watch on YouTube",
+                        "link": {
+                          "url": "https://www.youtube.com/watch?v=bjoG0sU9K0M&t=476s",
+                          "is_external": "on",
+                          "nofollow": "",
+                          "custom_attributes": ""
+                        },
+                        "align": "justify",
+                        "align_mobile": "justify",
+                        "size": "md",
+                        "button_text_color": "#192B40",
+                        "background_color": "#EDF2F8",
+                        "hover_color": "#192B40",
+                        "button_background_hover_color": "#DDE6F1",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "8",
+                          "right": "8",
+                          "bottom": "8",
+                          "left": "8",
+                          "isLinked": true
+                        },
+                        "text_padding": {
+                          "unit": "px",
+                          "top": "12",
+                          "right": "17",
+                          "bottom": "12",
+                          "left": "17",
+                          "isLinked": false
+                        },
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25,
+                          "sizes": []
+                        },
+                        "selected_icon": {
+                          "value": "fas fa-arrow-right",
+                          "library": "fa-solid"
+                        },
+                        "icon_align": "right",
+                        "icon_indent": {
+                          "unit": "px",
+                          "size": 8,
+                          "sizes": []
+                        },
+                        "_title": "Watch on YouTube"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "0341c039",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "12",
+                      "row": "12",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "22",
+                      "right": "22",
+                      "bottom": "22",
+                      "left": "22",
+                      "isLinked": true
+                    },
+                    "width": {
+                      "unit": "%",
+                      "size": 31.8,
+                      "sizes": []
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 48,
+                      "sizes": []
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100,
+                      "sizes": []
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "15",
+                      "right": "15",
+                      "bottom": "15",
+                      "left": "15",
+                      "isLinked": true
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#DCE5EF",
+                    "padding_mobile": {
+                      "unit": "px",
+                      "top": "18",
+                      "right": "18",
+                      "bottom": "18",
+                      "left": "18",
+                      "isLinked": true
+                    },
+                    "flex_justify_content": "space-between",
+                    "_title": "Manage images and files"
+                  },
+                  "elements": [
+                    {
+                      "id": "0341c034",
+                      "elType": "widget",
+                      "widgetType": "video",
+                      "isInner": false,
+                      "settings": {
+                        "video_type": "youtube",
+                        "youtube_url": "https://www.youtube.com/watch?v=_A-Er-XuOtU",
+                        "autoplay": "",
+                        "mute": "",
+                        "controls": "yes",
+                        "lazy_load": "yes",
+                        "yt_privacy": "yes",
+                        "aspect_ratio": "169",
+                        "_title": "Video: Manage images and files"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c035",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Manage images and files",
+                        "header_size": "h3",
+                        "title_color": "#192B40",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.17,
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "_title": "Manage images and files"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c036",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Learn to upload, find, edit, and reuse files in the Media Library.</p>",
+                        "text_color": "#52677E",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.55,
+                          "sizes": []
+                        },
+                        "_title": "Text"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c037",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p><strong>Source:</strong> WordPress</p>",
+                        "text_color": "#52677E",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 12,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.55,
+                          "sizes": []
+                        },
+                        "_title": "Text"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c038",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "isInner": false,
+                      "settings": {
+                        "text": "Watch on YouTube",
+                        "link": {
+                          "url": "https://www.youtube.com/watch?v=_A-Er-XuOtU",
+                          "is_external": "on",
+                          "nofollow": "",
+                          "custom_attributes": ""
+                        },
+                        "align": "justify",
+                        "align_mobile": "justify",
+                        "size": "md",
+                        "button_text_color": "#192B40",
+                        "background_color": "#EDF2F8",
+                        "hover_color": "#192B40",
+                        "button_background_hover_color": "#DDE6F1",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "8",
+                          "right": "8",
+                          "bottom": "8",
+                          "left": "8",
+                          "isLinked": true
+                        },
+                        "text_padding": {
+                          "unit": "px",
+                          "top": "12",
+                          "right": "17",
+                          "bottom": "12",
+                          "left": "17",
+                          "isLinked": false
+                        },
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25,
+                          "sizes": []
+                        },
+                        "selected_icon": {
+                          "value": "fas fa-arrow-right",
+                          "library": "fa-solid"
+                        },
+                        "icon_align": "right",
+                        "icon_indent": {
+                          "unit": "px",
+                          "size": 8,
+                          "sizes": []
+                        },
+                        "_title": "Watch on YouTube"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "0341c052",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "column": "14",
+              "row": "14",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "_title": "WooCommerce training"
+          },
+          "elements": [
+            {
+              "id": "0341c03c",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Learn WooCommerce",
+                "header_size": "h2",
+                "title_color": "#192B40",
+                "typography_typography": "custom",
+                "typography_font_family": "Arial",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 27,
+                  "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.17,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 25,
+                  "sizes": []
+                },
+                "_title": "Learn WooCommerce"
+              },
+              "elements": []
+            },
+            {
+              "id": "0341c03d",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>For online stores: learn your way around WooCommerce and handle products and orders.</p>",
+                "text_color": "#52677E",
+                "typography_typography": "custom",
+                "typography_font_family": "Arial",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "_title": "Text"
+              },
+              "elements": []
+            },
+            {
+              "id": "0341c050",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "row",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "16",
+                  "row": "16",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "flex_direction_mobile": "column",
+                "flex_wrap": "wrap",
+                "flex_wrap_mobile": "nowrap",
+                "flex_justify_content": "space-between",
+                "flex_align_items": "stretch",
+                "_title": "WooCommerce training videos"
+              },
+              "elements": [
+                {
+                  "id": "0341c043",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "12",
+                      "row": "12",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "22",
+                      "right": "22",
+                      "bottom": "22",
+                      "left": "22",
+                      "isLinked": true
+                    },
+                    "width": {
+                      "unit": "%",
+                      "size": 31.8,
+                      "sizes": []
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 48,
+                      "sizes": []
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100,
+                      "sizes": []
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "15",
+                      "right": "15",
+                      "bottom": "15",
+                      "left": "15",
+                      "isLinked": true
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#DCE5EF",
+                    "padding_mobile": {
+                      "unit": "px",
+                      "top": "18",
+                      "right": "18",
+                      "bottom": "18",
+                      "left": "18",
+                      "isLinked": true
+                    },
+                    "flex_justify_content": "space-between",
+                    "_title": "WooCommerce dashboard tour"
+                  },
+                  "elements": [
+                    {
+                      "id": "0341c03e",
+                      "elType": "widget",
+                      "widgetType": "video",
+                      "isInner": false,
+                      "settings": {
+                        "video_type": "youtube",
+                        "youtube_url": "https://www.youtube.com/watch?v=KEDq7ripmXs",
+                        "autoplay": "",
+                        "mute": "",
+                        "controls": "yes",
+                        "lazy_load": "yes",
+                        "yt_privacy": "yes",
+                        "aspect_ratio": "169",
+                        "_title": "Video: WooCommerce dashboard tour"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c03f",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "WooCommerce dashboard tour",
+                        "header_size": "h3",
+                        "title_color": "#192B40",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.17,
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "_title": "WooCommerce dashboard tour"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c040",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Get familiar with the store dashboard and where to find your main tools.</p>",
+                        "text_color": "#52677E",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.55,
+                          "sizes": []
+                        },
+                        "_title": "Text"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c041",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p><strong>Source:</strong> WooCommerce</p>",
+                        "text_color": "#52677E",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 12,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.55,
+                          "sizes": []
+                        },
+                        "_title": "Text"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c042",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "isInner": false,
+                      "settings": {
+                        "text": "Watch on YouTube",
+                        "link": {
+                          "url": "https://www.youtube.com/watch?v=KEDq7ripmXs",
+                          "is_external": "on",
+                          "nofollow": "",
+                          "custom_attributes": ""
+                        },
+                        "align": "justify",
+                        "align_mobile": "justify",
+                        "size": "md",
+                        "button_text_color": "#192B40",
+                        "background_color": "#EDF2F8",
+                        "hover_color": "#192B40",
+                        "button_background_hover_color": "#DDE6F1",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "8",
+                          "right": "8",
+                          "bottom": "8",
+                          "left": "8",
+                          "isLinked": true
+                        },
+                        "text_padding": {
+                          "unit": "px",
+                          "top": "12",
+                          "right": "17",
+                          "bottom": "12",
+                          "left": "17",
+                          "isLinked": false
+                        },
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25,
+                          "sizes": []
+                        },
+                        "selected_icon": {
+                          "value": "fas fa-arrow-right",
+                          "library": "fa-solid"
+                        },
+                        "icon_align": "right",
+                        "icon_indent": {
+                          "unit": "px",
+                          "size": 8,
+                          "sizes": []
+                        },
+                        "_title": "Watch on YouTube"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "0341c049",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "12",
+                      "row": "12",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "22",
+                      "right": "22",
+                      "bottom": "22",
+                      "left": "22",
+                      "isLinked": true
+                    },
+                    "width": {
+                      "unit": "%",
+                      "size": 31.8,
+                      "sizes": []
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 48,
+                      "sizes": []
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100,
+                      "sizes": []
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "15",
+                      "right": "15",
+                      "bottom": "15",
+                      "left": "15",
+                      "isLinked": true
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#DCE5EF",
+                    "padding_mobile": {
+                      "unit": "px",
+                      "top": "18",
+                      "right": "18",
+                      "bottom": "18",
+                      "left": "18",
+                      "isLinked": true
+                    },
+                    "flex_justify_content": "space-between",
+                    "_title": "Add and manage products"
+                  },
+                  "elements": [
+                    {
+                      "id": "0341c044",
+                      "elType": "widget",
+                      "widgetType": "video",
+                      "isInner": false,
+                      "settings": {
+                        "video_type": "youtube",
+                        "youtube_url": "https://www.youtube.com/watch?v=gFy8fVFhS3U",
+                        "autoplay": "",
+                        "mute": "",
+                        "controls": "yes",
+                        "lazy_load": "yes",
+                        "yt_privacy": "yes",
+                        "aspect_ratio": "169",
+                        "_title": "Video: Add and manage products"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c045",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Add and manage products",
+                        "header_size": "h3",
+                        "title_color": "#192B40",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.17,
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "_title": "Add and manage products"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c046",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Learn to create simple, variable, grouped, virtual, and downloadable products.</p>",
+                        "text_color": "#52677E",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.55,
+                          "sizes": []
+                        },
+                        "_title": "Text"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c047",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p><strong>Source:</strong> Nicole Makes Websites (2025)</p>",
+                        "text_color": "#52677E",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 12,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.55,
+                          "sizes": []
+                        },
+                        "_title": "Text"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c048",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "isInner": false,
+                      "settings": {
+                        "text": "Watch on YouTube",
+                        "link": {
+                          "url": "https://www.youtube.com/watch?v=gFy8fVFhS3U",
+                          "is_external": "on",
+                          "nofollow": "",
+                          "custom_attributes": ""
+                        },
+                        "align": "justify",
+                        "align_mobile": "justify",
+                        "size": "md",
+                        "button_text_color": "#192B40",
+                        "background_color": "#EDF2F8",
+                        "hover_color": "#192B40",
+                        "button_background_hover_color": "#DDE6F1",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "8",
+                          "right": "8",
+                          "bottom": "8",
+                          "left": "8",
+                          "isLinked": true
+                        },
+                        "text_padding": {
+                          "unit": "px",
+                          "top": "12",
+                          "right": "17",
+                          "bottom": "12",
+                          "left": "17",
+                          "isLinked": false
+                        },
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25,
+                          "sizes": []
+                        },
+                        "selected_icon": {
+                          "value": "fas fa-arrow-right",
+                          "library": "fa-solid"
+                        },
+                        "icon_align": "right",
+                        "icon_indent": {
+                          "unit": "px",
+                          "size": 8,
+                          "sizes": []
+                        },
+                        "_title": "Watch on YouTube"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "0341c04f",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "12",
+                      "row": "12",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "22",
+                      "right": "22",
+                      "bottom": "22",
+                      "left": "22",
+                      "isLinked": true
+                    },
+                    "width": {
+                      "unit": "%",
+                      "size": 31.8,
+                      "sizes": []
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 48,
+                      "sizes": []
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100,
+                      "sizes": []
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "15",
+                      "right": "15",
+                      "bottom": "15",
+                      "left": "15",
+                      "isLinked": true
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#DCE5EF",
+                    "padding_mobile": {
+                      "unit": "px",
+                      "top": "18",
+                      "right": "18",
+                      "bottom": "18",
+                      "left": "18",
+                      "isLinked": true
+                    },
+                    "flex_justify_content": "space-between",
+                    "_title": "Manage customer orders"
+                  },
+                  "elements": [
+                    {
+                      "id": "0341c04a",
+                      "elType": "widget",
+                      "widgetType": "video",
+                      "isInner": false,
+                      "settings": {
+                        "video_type": "youtube",
+                        "youtube_url": "https://www.youtube.com/watch?v=KcmY7ng5tqU",
+                        "autoplay": "",
+                        "mute": "",
+                        "controls": "yes",
+                        "lazy_load": "yes",
+                        "yt_privacy": "yes",
+                        "aspect_ratio": "169",
+                        "_title": "Video: Manage customer orders"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c04b",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Manage customer orders",
+                        "header_size": "h3",
+                        "title_color": "#192B40",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.17,
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "_title": "Manage customer orders"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c04c",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>See how to view order details, change statuses, handle refunds, and manage customer emails.</p>",
+                        "text_color": "#52677E",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.55,
+                          "sizes": []
+                        },
+                        "_title": "Text"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c04d",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p><strong>Source:</strong> Web By Simran Kaur (2025)</p>",
+                        "text_color": "#52677E",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 12,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.55,
+                          "sizes": []
+                        },
+                        "_title": "Text"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0341c04e",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "isInner": false,
+                      "settings": {
+                        "text": "Watch on YouTube",
+                        "link": {
+                          "url": "https://www.youtube.com/watch?v=KcmY7ng5tqU",
+                          "is_external": "on",
+                          "nofollow": "",
+                          "custom_attributes": ""
+                        },
+                        "align": "justify",
+                        "align_mobile": "justify",
+                        "size": "md",
+                        "button_text_color": "#192B40",
+                        "background_color": "#EDF2F8",
+                        "hover_color": "#192B40",
+                        "button_background_hover_color": "#DDE6F1",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "8",
+                          "right": "8",
+                          "bottom": "8",
+                          "left": "8",
+                          "isLinked": true
+                        },
+                        "text_padding": {
+                          "unit": "px",
+                          "top": "12",
+                          "right": "17",
+                          "bottom": "12",
+                          "left": "17",
+                          "isLinked": false
+                        },
+                        "typography_typography": "custom",
+                        "typography_font_family": "Arial",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25,
+                          "sizes": []
+                        },
+                        "selected_icon": {
+                          "value": "fas fa-arrow-right",
+                          "library": "fa-solid"
+                        },
+                        "icon_align": "right",
+                        "icon_indent": {
+                          "unit": "px",
+                          "size": 8,
+                          "sizes": []
+                        },
+                        "_title": "Watch on YouTube"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "0341c051",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Video interfaces may differ slightly from your installed versions. Follow your website's setup and check with your support team before making major changes.</p>",
+                "text_color": "#52677E",
+                "typography_typography": "custom",
+                "typography_font_family": "Arial",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 13,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "_title": "Text"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "0341c057",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "column": "10",
+              "row": "10",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "25",
+              "right": "28",
+              "bottom": "25",
+              "left": "28",
+              "isLinked": false
+            },
+            "background_background": "classic",
+            "background_color": "#E8F4F2",
+            "border_radius": {
+              "unit": "px",
+              "top": "16",
+              "right": "16",
+              "bottom": "16",
+              "left": "16",
+              "isLinked": true
+            },
+            "padding_mobile": {
+              "unit": "px",
+              "top": "20",
+              "right": "20",
+              "bottom": "20",
+              "left": "20",
+              "isLinked": true
+            },
+            "_title": "Support and tips"
+          },
+          "elements": [
+            {
+              "id": "0341c053",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Need something changed?",
+                "header_size": "h2",
+                "title_color": "#192B40",
+                "typography_typography": "custom",
+                "typography_font_family": "Arial",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 27,
+                  "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.17,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 25,
+                  "sizes": []
+                },
+                "_title": "Need something changed?"
+              },
+              "elements": []
+            },
+            {
+              "id": "0341c054",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>I sincerely hope you enjoy your new website. If there is anything you need changed, something is not working as expected, or you need help with the technical side, please get in touch. I am happy to help!</p>",
+                "text_color": "#52677E",
+                "typography_typography": "custom",
+                "typography_font_family": "Arial",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "_title": "Text"
+              },
+              "elements": []
+            },
+            {
+              "id": "0341c055",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p><strong>Contact your webmaster:</strong> [Add your support email, phone number or help portal here]</p><p><strong>Rickie Proctor</strong><br>Your Webmaster</p>",
+                "text_color": "#52677E",
+                "typography_typography": "custom",
+                "typography_font_family": "Arial",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "_title": "Text"
+              },
+              "elements": []
+            },
+            {
+              "id": "0341c056",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p><strong>Quick tip:</strong> Preview changes before publishing. Check with me before changing plugins, themes, checkout, payment, or shipping settings. Never send passwords by email.</p>",
+                "text_color": "#52677E",
+                "typography_typography": "custom",
+                "typography_font_family": "Arial",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 14,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.55,
+                  "sizes": []
+                },
+                "_title": "Text"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

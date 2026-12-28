@@ -499,6 +499,12 @@ require_once get_stylesheet_directory() . '/inc/site-branding.php';
 
 
 
+/* Client Dashboard Elementor template (registered into the Elementor library) */
+require_once get_stylesheet_directory() . '/inc/client-dashboard-template.php';
+
+
+
+
 
 /* Custom Maintenance Page */
 function rmpit_custom_maintenance_mode() {
